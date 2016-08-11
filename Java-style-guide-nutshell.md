@@ -1,15 +1,22 @@
 # Order in class
 ~~~ java
-// Sample:
+// First sort by:
 public class Foo {
 
-
-	private TextView _textView;
-	private Adapter _adapter;
-	private RecyclerView _recyclerView;
+	// public
+	// package
+	// protected
+	// private
 }
 ~~~
 
+// Second sort by:
+public class Foo {
+
+	// field
+	// methods
+}
+~~~
 
 # Fields:
 
