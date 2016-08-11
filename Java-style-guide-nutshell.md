@@ -2,7 +2,6 @@
 ~~~ java
 // First sort by:
 public class Foo {
-
 	// public
 	// package
 	// protected
@@ -10,9 +9,9 @@ public class Foo {
 }
 ~~~
 
+~~~ java
 // Second sort by:
 public class Foo {
-
 	// field
 	// methods
 }
