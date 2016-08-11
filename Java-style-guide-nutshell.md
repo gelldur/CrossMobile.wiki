@@ -1,3 +1,7 @@
+We use camelCase
+
+
+
 # Order in class
 ~~~ java
 // First sort by:
