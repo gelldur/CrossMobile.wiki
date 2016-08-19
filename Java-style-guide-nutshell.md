@@ -6,6 +6,7 @@ We use camelCase
 ~~~ java
 // First sort by:
 public class Foo {
+	// android lifecycle methods in order
 	// public
 	// package
 	// protected
@@ -21,16 +22,6 @@ public class Foo {
 }
 ~~~
 
-~~~ java
-// Android exception:
-public class Foo {
-	// lifecycle methods in order
-	// public
-	// package
-	// protected
-	// private
-}
-~~~
 
 # Fields:
 
