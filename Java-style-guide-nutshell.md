@@ -21,6 +21,17 @@ public class Foo {
 }
 ~~~
 
+~~~ java
+// Android exception:
+public class Foo {
+	// lifecycle methods in order
+	// public
+	// package
+	// protected
+	// private
+}
+~~~
+
 # Fields:
 
 ~~~ java
